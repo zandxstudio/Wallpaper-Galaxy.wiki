@@ -67,7 +67,7 @@ We may modify these Terms of Use at any time. Continued use of the App after cha
 
 ## 14. Governing Law
 
-These Terms of Use shall be governed by the laws of [Your Jurisdiction], without regard to its conflict of law provisions.
+These Terms of Use shall be governed by the laws of California, United States, without regard to its conflict of law provisions.
 
 ## 15. Contact Information
 
